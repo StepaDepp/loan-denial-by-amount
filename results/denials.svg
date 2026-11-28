@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360">
+<rect width="100%" height="100%" fill="#faf9f5"/>
+<g font-family="Arial, sans-serif" fill="#183648">
+<text x="24" y="36" font-size="23">Доля отказов по сумме кредита</text>
+<text x="24" y="66" font-size="15">Сумма в тыс. USD · Округ Колумбия, 2023</text>
+<text x="24" y="107">0 – &lt;250</text>
+<rect x="170" y="90" width="412.11" height="22" fill="#23796f"/>
+<text x="590.11" y="107">20.61 %</text>
+<text x="24" y="155">250 – &lt;500</text>
+<rect x="170" y="138" width="187.04" height="22" fill="#23796f"/>
+<text x="365.04" y="155">9.35 %</text>
+<text x="24" y="203">500 – &lt;750</text>
+<rect x="170" y="186" width="163.34" height="22" fill="#23796f"/>
+<text x="341.34" y="203">8.17 %</text>
+<text x="24" y="251">750 – &lt;1000</text>
+<rect x="170" y="234" width="125.15" height="22" fill="#23796f"/>
+<text x="303.15" y="251">6.26 %</text>
+<text x="24" y="299">1 000 и более</text>
+<rect x="170" y="282" width="151.35" height="22" fill="#23796f"/>
+<text x="329.35" y="299">7.57 %</text>
+<text x="24" y="338" font-size="14">Источник: CFPB/FFIEC, HMDA · 6 830 решений</text></g></svg>
